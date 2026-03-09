@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>新刃有限公司｜家電維修・洗衣機出租・水電工程</title>
+  <meta name="description" content="新刃有限公司提供洗衣機、冰箱、冷氣維修，洗衣機出租、二手洗衣機販售、材料販售、水電工程、販賣機保養與太陽能清洗等專業服務。" />
+  <meta name="keywords" content="新刃有限公司, 家電維修, 洗衣機維修, 冰箱維修, 冷氣維修, 洗衣機出租, 二手洗衣機, 水電工程, 販賣機保養, 太陽能清洗, 新北市五股區" />
+  <meta property="og:title" content="新刃有限公司｜家電維修・洗衣機出租・水電工程" />
+  <meta property="og:description" content="專業家電維修與到府服務，提供洗衣機出租、二手洗衣機販售、水電工程、販賣機保養與太陽能清洗。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="zh_TW" />
+
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+
+  <style>
+    :root {
+      --primary-color: #1e40af;
+      --primary-dark: #1e3a8a;
+      --accent-color: #f59e0b;
+      --accent-dark: #d97706;
+      --text-color: #1f2937;
+      --muted-text: #6b7280;
+      --light-bg: #f8fafc;
+      --border-color: #e5e7eb;
+      --success-color: #059669;
+      --shadow-soft: 0 10px 30px rgba(15, 23, 42, 0.08);
+      --shadow-hover: 0 16px 40px rgba(15, 23, 42, 0.14);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--text-color);
+      background: #fff;
+      box-sizing: border-box;
+    }
+
+    *, *::before, *::after {
+      box-sizing: inherit;
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at top right, rgba(245, 158, 11, 0.22), transparent 28%),
+        linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0));
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.18);
+      backdrop-filter: blur(6px);
+    }
+
+    .section-title {
+      color: var(--primary-color);
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 0.75rem;
+      position: relative;
+      padding-bottom: 0.9rem;
+      line-height: 1.2;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 64px;
+      height: 4px;
+      border-radius: 999px;
+      background: var(--accent-color);
+    }
+
+    .section-desc {
+      max-width: 760px;
+      color: var(--muted-text);
+      line-height: 1.8;
+      margin-bottom: 3rem;
+    }
+
+    .nav-link {
+      color: var(--text-color);
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 0.25s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--primary-color);
+    }
+
+    .btn-primary {
+      background: var(--accent-color);
+      color: #fff;
+      transition: all 0.25s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff;
+      transition: all 0.25s ease;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.12);
+    }
+
+    .card,
+    .service-card,
+    .reason-card,
+    .contact-card,
+    .faq-card,
+    .feature-card {
+      background: #fff;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-soft);
+      transition: all 0.28s ease;
+    }
+
+    .service-card {
+      border-left: 4px solid var(--accent-color);
+    }
+
+    .card:hover,
+    .service-card:hover,
+    .reason-card:hover,
+    .contact-card:hover,
+    .faq-card:hover,
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .service-icon-wrap {
+      width: 84px;
+      height: 84px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, #eff6ff 0%, #f8fbff 100%);
+      border: 1px solid #dbeafe;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    .check-list li {
+      position: relative;
+      padding-left: 1.7rem;
+    }
+
+    .check-list li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--success-color);
+      font-weight: 800;
+    }
+
+    .mobile-menu {
+      display: none;
+    }
+
+    .mobile-menu.active {
+      display: block;
+    }
+
+    .floating-call {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 60;
+      box-shadow: 0 16px 30px rgba(0,0,0,0.16);
+    }
+
+    .highlight-box {
+      background: linear-gradient(135deg, #eff6ff 0%, #f8fafc 100%);
+      border: 1px solid #dbeafe;
+    }
+
+    footer {
+      background: var(--primary-color);
+      color: #fff;
+    }
+
+    @media (max-width: 767px) {
+      .section-title {
+        font-size: 1.7rem;
+      }
+    }
+  </style>
+</head>
+<body class="h-full w-full overflow-auto">
+  <header class="bg-white/95 backdrop-blur shadow-sm sticky top-0 z-50 border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="flex items-center justify-center">
+  <svg width="42" height="42" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- 現代維修標誌：圓環 + 火花 -->
+
+  <!-- 深藍背景 -->
+  <circle cx="50" cy="50" r="46" fill="#0f172a"/>
+
+  <!-- 外環象徵服務循環 -->
+  <circle cx="50" cy="50" r="30" fill="none" stroke="#38bdf8" stroke-width="6" stroke-dasharray="120 40"/>
+
+  <!-- 中心火花（修復/技術） -->
+  <path d="M50 28 L54 42 L68 42 L56 50 L60 64 L50 56 L40 64 L44 50 L32 42 L46 42 Z" fill="#f59e0b"/>
+
+  <!-- 中心點 -->
+  <circle cx="50" cy="50" r="5" fill="#ffffff"/>
+</svg>
+</div>
+        <div>
+          <h1 class="text-xl font-bold leading-tight" id="company-name">新刃有限公司</h1>
+          <p class="text-sm text-gray-500">專業家電維修與到府服務</p>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="#services" class="nav-link">服務項目</a>
+        <a href="#advantages" class="nav-link">服務優勢</a>
+        <a href="#process" class="nav-link">服務流程</a>
+        <a href="#faq" class="nav-link">常見問題</a>
+        <a href="#contact" class="nav-link">聯絡我們</a>
+        <a href="tel:0966446617" class="btn-primary px-5 py-2.5 rounded-lg font-semibold">立即來電</a>
+      </nav>
+
+      <button id="menu-toggle" class="md:hidden text-2xl px-2 py-1" aria-label="開啟選單">☰</button>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu md:hidden border-t border-gray-100 bg-white">
+      <div class="px-4 py-3 flex flex-col gap-3">
+        <a href="#services" class="nav-link">服務項目</a>
+        <a href="#advantages" class="nav-link">服務優勢</a>
+        <a href="#process" class="nav-link">服務流程</a>
+        <a href="#faq" class="nav-link">常見問題</a>
+        <a href="#contact" class="nav-link">聯絡我們</a>
+        <a href="tel:0966446617" class="btn-primary text-center px-5 py-3 rounded-lg font-semibold">立即來電</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero py-20 md:py-28 px-4">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center relative z-10">
+      <div>
+        <div class="hero-badge inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm mb-6">
+          <span>🔧</span>
+          <span>新北地區專業服務</span>
+        </div>
+
+        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-5">
+          專業家電維修、水電工程<br class="hidden md:block" />
+          與洗衣機相關服務
+        </h2>
+
+        <p class="text-lg md:text-xl opacity-95 leading-8 mb-8" id="tagline">
+          洗衣機、冰箱、冷氣維修，洗衣機出租、材料販售、水電工程與設備保養，一通電話快速協助處理。
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 mb-8">
+          <a href="tel:0966446617" class="btn-primary inline-flex items-center justify-center px-8 py-3.5 rounded-xl font-bold">📞 立即來電</a>
+          <a href="#services" class="btn-secondary inline-flex items-center justify-center px-8 py-3.5 rounded-xl font-semibold">查看服務項目</a>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-4">
+          <div class="hero-badge rounded-xl p-4">
+            <div class="text-2xl font-bold">快速</div>
+            <div class="text-sm opacity-90 mt-1">到府評估與處理</div>
+          </div>
+          <div class="hero-badge rounded-xl p-4">
+            <div class="text-2xl font-bold">專業</div>
+            <div class="text-sm opacity-90 mt-1">經驗技術服務</div>
+          </div>
+          <div class="hero-badge rounded-xl p-4">
+            <div class="text-2xl font-bold">安心</div>
+            <div class="text-sm opacity-90 mt-1">合理價格與售後</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="bg-white/10 rounded-3xl p-6 md:p-8 border border-white/15 backdrop-blur">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="bg-white text-slate-800 rounded-2xl p-5">
+              <div class="text-3xl mb-3">🧺</div>
+              <h3 class="font-bold mb-2">洗衣機服務</h3>
+              <p class="text-sm text-gray-600">維修、出租、販售、材料供應</p>
+            </div>
+            <div class="bg-white text-slate-800 rounded-2xl p-5">
+              <div class="text-3xl mb-3">❄️</div>
+              <h3 class="font-bold mb-2">冰箱 / 冷氣維修</h3>
+              <p class="text-sm text-gray-600">快速檢修，減少生活不便</p>
+            </div>
+            <div class="bg-white text-slate-800 rounded-2xl p-5">
+              <div class="text-3xl mb-3">🚰</div>
+              <h3 class="font-bold mb-2">水電工程</h3>
+              <p class="text-sm text-gray-600">安裝、維修、改善用電用水</p>
+            </div>
+            <div class="bg-white text-slate-800 rounded-2xl p-5">
+              <div class="text-3xl mb-3">☀️</div>
+              <h3 class="font-bold mb-2">設備保養</h3>
+              <p class="text-sm text-gray-600">販賣機與太陽能清洗服務</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-10 px-4 bg-white border-b border-gray-100">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
+      <div class="feature-card rounded-2xl p-6">
+        <div class="text-3xl mb-3">📍</div>
+        <h3 class="font-bold text-lg mb-2">服務地區</h3>
+        <p class="text-gray-600">以新北市五股區為據點，提供鄰近地區到府服務。</p>
+      </div>
+      <div class="feature-card rounded-2xl p-6">
+        <div class="text-3xl mb-3">⏰</div>
+        <h3 class="font-bold text-lg mb-2">營業資訊</h3>
+        <p class="text-gray-600">歡迎來電洽詢服務時段、維修內容與現場安排。</p>
+      </div>
+      <div class="feature-card rounded-2xl p-6">
+        <div class="text-3xl mb-3">🛡️</div>
+        <h3 class="font-bold text-lg mb-2">服務保證</h3>
+        <p class="text-gray-600">專業檢測、合理報價，重視售後服務與客戶體驗。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="py-16 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="section-title">我們的服務</h3>
+      <p class="section-desc">提供家電維修、洗衣機相關服務、水電工程與設備保養，依照不同客戶需求提供專業處理與合適方案。</p>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="service-card p-6 rounded-2xl">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 80 80" width="64" height="64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="16" y="10" width="48" height="60" rx="8" fill="#EFF6FF" stroke="#1E40AF" stroke-width="3"/>
+              <rect x="16" y="10" width="48" height="14" rx="8" fill="#1E40AF"/>
+              <circle cx="27" cy="17" r="2.2" fill="#F59E0B"/>
+              <circle cx="34" cy="17" r="2.2" fill="#F59E0B"/>
+              <circle cx="40" cy="43" r="15" fill="white" stroke="#1E40AF" stroke-width="3"/>
+              <circle cx="40" cy="43" r="8" fill="#DBEAFE" stroke="#F59E0B" stroke-width="2"/>
+            </svg>
+          </div>
+          <h4 class="text-xl font-bold mb-3">家電維修</h4>
+          <p class="text-gray-600 leading-7">洗衣機、冰箱、冷氣等家電專業檢修，快速找出問題並協助處理，減少生活不便。</p>
+        </div>
+
+        <div class="service-card p-6 rounded-2xl">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 80 80" width="64" height="64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="16" y="10" width="48" height="60" rx="8" fill="#EFF6FF" stroke="#1E40AF" stroke-width="3"/>
+              <rect x="16" y="10" width="48" height="14" rx="8" fill="#1E40AF"/>
+              <circle cx="27" cy="17" r="2.2" fill="#F59E0B"/>
+              <circle cx="34" cy="17" r="2.2" fill="#F59E0B"/>
+              <circle cx="40" cy="43" r="15" fill="white" stroke="#1E40AF" stroke-width="3"/>
+              <circle cx="40" cy="43" r="8" fill="#DBEAFE" stroke="#F59E0B" stroke-width="2"/>
+              <path d="M56 18H68" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+              <path d="M62 12V24" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h4 class="text-xl font-bold mb-3">洗衣機出租</h4>
+          <p class="text-gray-600 leading-7">提供靈活租賃方案，適合獨立套房、一年起租、免費維修，以便滿足需要洗衣機卻不想購買的需求。</p>
+        </div>
+
+        <div class="service-card p-6 rounded-2xl">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 80 80" width="64" height="64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="16" y="10" width="48" height="60" rx="8" fill="#EFF6FF" stroke="#1E40AF" stroke-width="3"/>
+              <rect x="16" y="10" width="48" height="14" rx="8" fill="#1E40AF"/>
+              <circle cx="27" cy="17" r="2.2" fill="#F59E0B"/>
+              <circle cx="34" cy="17" r="2.2" fill="#F59E0B"/>
+              <circle cx="40" cy="43" r="15" fill="white" stroke="#1E40AF" stroke-width="3"/>
+              <circle cx="40" cy="43" r="8" fill="#DBEAFE" stroke="#F59E0B" stroke-width="2"/>
+              <path d="M54 52L59 57L68 46" stroke="#059669" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h4 class="text-xl font-bold mb-3">二手洗衣機販售</h4>
+          <p class="text-gray-600 leading-7">精選狀況良好的二手洗衣機，經整理與檢測後提供實惠選擇。</p>
+        </div>
+
+        <div class="service-card p-6 rounded-2xl">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 80 80" width="64" height="64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M49 14C43 18 42 26 46 31L28 49C25 52 25 57 28 60C31 63 36 63 39 60L57 42C62 46 70 45 74 39C68 40 63 39 60 35C56 31 55 25 57 19C54 19 51 17 49 14Z" fill="#EFF6FF" stroke="#1E40AF" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M18 18C18 13 22 10 26 10C30 10 34 13 34 18C34 25 26 32 26 32C26 32 18 25 18 18Z" fill="#DBEAFE" stroke="#1E40AF" stroke-width="3"/>
+              <circle cx="18" cy="50" r="6" fill="#F59E0B"/>
+              <path d="M12 50H24" stroke="white" stroke-width="3" stroke-linecap="round"/>
+              <path d="M18 44V56" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h4 class="text-xl font-bold mb-3">二手洗衣機材料販售</h4>
+          <p class="text-gray-600 leading-7">提供各式洗衣機零件與耗材，停產材料、或買不到的材料都可以詢問。</p>
+        </div>
+
+        <div class="service-card p-6 rounded-2xl">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 80 80" width="64" height="64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M49 14C43 18 42 26 46 31L28 49C25 52 25 57 28 60C31 63 36 63 39 60L57 42C62 46 70 45 74 39C68 40 63 39 60 35C56 31 55 25 57 19C54 19 51 17 49 14Z" fill="#EFF6FF" stroke="#1E40AF" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M18 18C18 13 22 10 26 10C30 10 34 13 34 18C34 25 26 32 26 32C26 32 18 25 18 18Z" fill="#DBEAFE" stroke="#1E40AF" stroke-width="3"/>
+              <path d="M61 12L56 22H62L58 31" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h4 class="text-xl font-bold mb-3">水電工程</h4>
+          <p class="text-gray-600 leading-7">專業水電安裝與維修服務，提升居家與商用空間的安全與便利性。</p>
+        </div>
+
+        <div class="service-card p-6 rounded-2xl">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 80 80" width="64" height="64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="20" y="8" width="40" height="64" rx="6" fill="#EFF6FF" stroke="#1E40AF" stroke-width="3"/>
+              <rect x="26" y="14" width="28" height="18" rx="3" fill="#1E40AF"/>
+              <rect x="26" y="38" width="20" height="24" rx="3" fill="white" stroke="#1E40AF" stroke-width="2"/>
+              <circle cx="52" cy="44" r="3" fill="#F59E0B"/>
+              <rect x="49" y="50" width="6" height="12" rx="2" fill="#F59E0B"/>
+              <circle cx="31" cy="43" r="2" fill="#F59E0B"/>
+              <circle cx="40" cy="43" r="2" fill="#F59E0B"/>
+              <circle cx="31" cy="51" r="2" fill="#F59E0B"/>
+              <circle cx="40" cy="51" r="2" fill="#F59E0B"/>
+            </svg>
+          </div>
+          <h4 class="text-xl font-bold mb-3">販賣機保養</h4>
+          <p class="text-gray-600 leading-7">提供販賣機定期保養、清潔與基礎維護，協助延長設備使用壽命。</p>
+        </div>
+
+        <div class="service-card p-6 rounded-2xl md:col-span-2 lg:col-span-1">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 80 80" width="64" height="64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="14" y="22" width="40" height="28" rx="3" fill="#EFF6FF" stroke="#1E40AF" stroke-width="3"/>
+              <line x1="24" y1="22" x2="24" y2="50" stroke="#1E40AF" stroke-width="2"/>
+              <line x1="34" y1="22" x2="34" y2="50" stroke="#1E40AF" stroke-width="2"/>
+              <line x1="44" y1="22" x2="44" y2="50" stroke="#1E40AF" stroke-width="2"/>
+              <line x1="14" y1="31" x2="54" y2="31" stroke="#1E40AF" stroke-width="2"/>
+              <line x1="14" y1="40" x2="54" y2="40" stroke="#1E40AF" stroke-width="2"/>
+              <line x1="34" y1="50" x2="30" y2="62" stroke="#1E40AF" stroke-width="3" stroke-linecap="round"/>
+              <line x1="42" y1="50" x2="46" y2="62" stroke="#1E40AF" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="62" cy="20" r="8" fill="#F59E0B"/>
+              <path d="M62 35C62 32 64 30 66 28C68 30 70 32 70 35C70 38 68 40 66 40C64 40 62 38 62 35Z" fill="#DBEAFE" stroke="#1E40AF" stroke-width="2"/>
+              <path d="M58 50C58 47 60 45 62 43C64 45 66 47 66 50C66 53 64 55 62 55C60 55 58 53 58 50Z" fill="#DBEAFE" stroke="#1E40AF" stroke-width="2"/>
+            </svg>
+          </div>
+          <h4 class="text-xl font-bold mb-3">太陽能清洗</h4>
+          <p class="text-gray-600 leading-7">太陽能板專業清潔維護，協助提升發電效率並維持設備良好狀態。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="advantages" class="py-16 px-4 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="section-title">為什麼選擇我們</h3>
+      <p class="section-desc">我們重視每一次服務品質，從接洽、檢查、報價到後續處理，盡力讓客戶感受到專業與安心。</p>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="reason-card rounded-2xl p-6">
+          <div class="text-3xl mb-3">👨‍🔧</div>
+          <h4 class="font-bold text-lg mb-2">專業技術</h4>
+          <p class="text-gray-600">具備實務經驗，能依設備狀況提供合適處理方式。</p>
+        </div>
+        <div class="reason-card rounded-2xl p-6">
+          <div class="text-3xl mb-3">🚗</div>
+          <h4 class="font-bold text-lg mb-2">快速服務</h4>
+          <p class="text-gray-600">提供到府評估與處理，協助客戶降低等待時間。</p>
+        </div>
+        <div class="reason-card rounded-2xl p-6">
+          <div class="text-3xl mb-3">💵</div>
+          <h4 class="font-bold text-lg mb-2">合理報價</h4>
+          <p class="text-gray-600">重視透明溝通，依需求與狀況提供合理服務方案。</p>
+        </div>
+        <div class="reason-card rounded-2xl p-6">
+          <div class="text-3xl mb-3">🤝</div>
+          <h4 class="font-bold text-lg mb-2">售後安心</h4>
+          <p class="text-gray-600">服務後仍重視客戶使用狀況與後續需求。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="py-16 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="section-title">服務流程</h3>
+      <p class="section-desc">簡單清楚的處理流程，讓客戶更容易了解服務安排與後續作業方式。</p>
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="card rounded-2xl p-6">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center text-white font-bold mb-4" style="background: var(--primary-color);">1</div>
+          <h4 class="font-bold text-lg mb-2">來電諮詢</h4>
+          <p class="text-gray-600">說明設備類型、故障情況與所在地區。</p>
+        </div>
+        <div class="card rounded-2xl p-6">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center text-white font-bold mb-4" style="background: var(--primary-color);">2</div>
+          <h4 class="font-bold text-lg mb-2">安排評估</h4>
+          <p class="text-gray-600">依需求安排到府檢查或進一步確認服務內容。</p>
+        </div>
+        <div class="card rounded-2xl p-6">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center text-white font-bold mb-4" style="background: var(--primary-color);">3</div>
+          <h4 class="font-bold text-lg mb-2">報價處理</h4>
+          <p class="text-gray-600">說明問題與建議方案，再進行維修或服務安排。</p>
+        </div>
+        <div class="card rounded-2xl p-6">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center text-white font-bold mb-4" style="background: var(--primary-color);">4</div>
+          <h4 class="font-bold text-lg mb-2">完成售後</h4>
+          <p class="text-gray-600">服務完成後，持續重視使用狀況與後續需求。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="py-16 px-4 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="section-title">關於新刃</h3>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-lg text-gray-700 mb-5 leading-8">新刃有限公司專注於家電維修與設備相關服務，提供洗衣機、冰箱、冷氣維修，以及洗衣機出租、二手洗衣機販售、材料供應、水電工程、販賣機保養與太陽能清洗等項目。</p>
+          <p class="text-lg text-gray-700 mb-6 leading-8">我們以專業技術、快速服務與合理價格為原則，協助客戶有效解決設備問題，讓居家與商業空間都能維持穩定運作。</p>
+          <ul class="check-list space-y-3 text-gray-700 leading-7">
+            <li>專業技術團隊，重視服務品質</li>
+            <li>可依需求安排到府服務與評估</li>
+            <li>服務項目多元，一次整合處理更方便</li>
+            <li>重視溝通與售後，讓客戶更安心</li>
+          </ul>
+        </div>
+        <div class="highlight-box rounded-3xl p-8">
+          <div class="text-5xl mb-5">🏢</div>
+          <h4 class="text-2xl font-bold mb-4" style="color: var(--primary-color);">專業、效率、安心</h4>
+          <p class="text-gray-700 leading-8 mb-6">無論是家庭用設備、租賃需求、零件材料，或是水電與保養服務，我們都希望以務實態度提供穩定可靠的支援。</p>
+          <div class="grid grid-cols-2 gap-4 text-center">
+            <div class="bg-white rounded-2xl p-4 border border-blue-100">
+              <div class="text-2xl font-bold" style="color: var(--primary-color);">多元</div>
+              <div class="text-sm text-gray-500 mt-1">服務整合</div>
+            </div>
+            <div class="bg-white rounded-2xl p-4 border border-blue-100">
+              <div class="text-2xl font-bold" style="color: var(--primary-color);">在地</div>
+              <div class="text-sm text-gray-500 mt-1">快速支援</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 px-4" style="background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);">
+    <div class="max-w-5xl mx-auto text-center text-white">
+      <h3 class="text-3xl md:text-4xl font-extrabold mb-4">有設備問題，現在就聯絡我們</h3>
+      <p class="text-lg opacity-95 mb-8 leading-8">家電維修、洗衣機出租、水電工程、設備保養等需求，歡迎來電洽詢，我們將盡快為您安排服務。</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="tel:0966446617" class="btn-primary px-8 py-3.5 rounded-xl font-bold">📞 撥打電話</a>
+        <a href="mailto:mrliao5271314@gmail.com" class="btn-secondary px-8 py-3.5 rounded-xl font-semibold">✉️ 寄送 Email</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="py-16 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="section-title">常見問題</h3>
+      <p class="section-desc">先整理幾個客戶常問的問題，讓您更快了解服務方式。</p>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="faq-card rounded-2xl p-6">
+          <h4 class="font-bold text-lg mb-3">是否可以到府維修？</h4>
+          <p class="text-gray-600 leading-7">可依設備類型、所在地區與實際情況安排到府評估與處理，建議先來電說明問題。</p>
+        </div>
+        <div class="faq-card rounded-2xl p-6">
+          <h4 class="font-bold text-lg mb-3">維修前會先報價嗎？</h4>
+          <p class="text-gray-600 leading-7">會先了解故障狀況並提供建議，再依實際需求安排後續處理與報價。</p>
+        </div>
+        <div class="faq-card rounded-2xl p-6">
+          <h4 class="font-bold text-lg mb-3">洗衣機出租有哪些適合對象？</h4>
+          <p class="text-gray-600 leading-7">套房、宿舍、租屋需求或臨時替代使用等情況，可來電洽詢細節。</p>
+        </div>
+        <div class="faq-card rounded-2xl p-6">
+          <h4 class="font-bold text-lg mb-3">聯絡時需要提供哪些資訊？</h4>
+          <p class="text-gray-600 leading-7">建議提供設備名稱、品牌型號、故障情況、所在地區與方便聯絡時間，安排會更有效率。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-16 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="section-title">聯絡我們</h3>
+      <p class="section-desc">有任何維修、出租、購買或保養需求，歡迎直接來電或來信，我們會盡快與您聯繫。</p>
+
+      <div class="grid md:grid-cols-3 gap-8 mb-10">
+        <div class="contact-card p-6 rounded-2xl text-center">
+          <div class="text-4xl mb-4">📞</div>
+          <h4 class="font-bold text-lg mb-2">電話</h4>
+          <p class="text-gray-600 mb-3">歡迎直接來電洽詢</p>
+          <a id="phone-link" href="tel:0966446617" class="font-semibold hover:underline" style="color: var(--primary-color);">0966-446-617</a>
+        </div>
+
+        <div class="contact-card p-6 rounded-2xl text-center">
+          <div class="text-4xl mb-4">📍</div>
+          <h4 class="font-bold text-lg mb-2">地址</h4>
+          <p class="text-gray-600 mb-3">來訪前可先電話聯繫</p>
+          <a id="address-link" href="https://maps.google.com/?q=248新北市五股區御成路120號" target="_blank" rel="noopener noreferrer" class="font-semibold hover:underline" style="color: var(--primary-color);">248新北市五股區御成路120號</a>
+        </div>
+
+        <div class="contact-card p-6 rounded-2xl text-center">
+          <div class="text-4xl mb-4">✉️</div>
+          <h4 class="font-bold text-lg mb-2">電子郵件</h4>
+          <p class="text-gray-600 mb-3">歡迎來信洽詢服務內容</p>
+          <a href="mailto:mrliao5271314@gmail.com" class="font-semibold hover:underline break-all" style="color: var(--primary-color);">mrliao5271314@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="highlight-box p-8 rounded-2xl border-l-4" style="border-left-color: var(--primary-color);">
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+          <div>
+            <h4 class="text-2xl font-bold mb-3" style="color: var(--primary-color);">服務諮詢提醒</h4>
+            <p class="text-gray-700 leading-8">來電或訊息時，若能先提供設備類型、故障情況、所在地區與方便聯絡時間，將有助於更快安排處理。</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-blue-100">
+            <ul class="check-list space-y-3 text-gray-700">
+              <li>設備名稱與品牌型號</li>
+              <li>故障情況或使用問題</li>
+              <li>所在地區</li>
+              <li>方便聯絡或到府時段</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10 px-4">
+    <div class="max-w-6xl mx-auto text-center">
+      <p class="mb-2 font-semibold">© <span id="current-year"></span> 新刃有限公司 版權所有</p>
+      <p class="opacity-80">提供專業家電維修、洗衣機服務、水電工程與設備保養</p>
+    </div>
+  </footer>
+
+  <a href="tel:0966446617" class="floating-call btn-primary w-14 h-14 rounded-full flex items-center justify-center text-2xl md:hidden" aria-label="立即撥打電話">📞</a>
+
+  <script>
+    const defaultConfig = {
+      company_name: '新刃有限公司',
+      phone: '0966446617',
+      address: '248新北市五股區御成路120號',
+      tagline: '洗衣機、冰箱、冷氣維修，洗衣機出租、材料販售、水電工程與設備保養，一通電話快速協助處理。'
+    };
+
+    let config = { ...defaultConfig };
+
+    function formatPhone(phone) {
+      const raw = (phone || '').replace(/\D/g, '');
+      if (raw.length === 10 && raw.startsWith('09')) {
+        return `${raw.slice(0,4)}-${raw.slice(4,7)}-${raw.slice(7)}`;
+      }
+      return phone || defaultConfig.phone;
+    }
+
+    function updateSiteContent(updatedConfig) {
+      config = updatedConfig;
+      const companyName = config.company_name || defaultConfig.company_name;
+      const phone = config.phone || defaultConfig.phone;
+      const address = config.address || defaultConfig.address;
+      const tagline = config.tagline || defaultConfig.tagline;
+
+      document.getElementById('company-name').textContent = companyName;
+      document.getElementById('tagline').textContent = tagline;
+
+      const phoneLink = document.getElementById('phone-link');
+      phoneLink.textContent = formatPhone(phone);
+      phoneLink.href = `tel:${phone.replace(/\s/g, '')}`;
+
+      const addressLink = document.getElementById('address-link');
+      addressLink.textContent = address;
+      addressLink.href = `https://maps.google.com/?q=${encodeURIComponent(address)}`;
+
+      document.title = `${companyName}｜家電維修・洗衣機出租・水電工程`;
+    }
+
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange: async (updatedConfig) => {
+          updateSiteContent(updatedConfig);
+        },
+        mapToCapabilities: () => ({
+          recolorables: [],
+          borderables: [],
+          fontEditable: undefined,
+          fontSizeable: undefined
+        }),
+        mapToEditPanelValues: (config) => new Map([
+          ['company_name', config.company_name || defaultConfig.company_name],
+          ['phone', config.phone || defaultConfig.phone],
+          ['address', config.address || defaultConfig.address],
+          ['tagline', config.tagline || defaultConfig.tagline]
+        ])
+      });
+    } else {
+      updateSiteContent(config);
+    }
+
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('active');
+    });
+
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
